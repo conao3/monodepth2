@@ -1,4 +1,4 @@
-# Monodepth2
+# monodepth2
 
 The reference PyTorch implementation for training and testing depth estimation models using the method described in:
 
