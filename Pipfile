@@ -4,7 +4,8 @@ verify_ssl = true
 name = "pypi"
 
 [packages]
-torch = "*"
+# PyTorch 2.16 requires ZIP checkpoints for weights-only loading.
+torch = "<2.16"
 torchvision = "*"
 tensorboardx = "*"
 opencv-python = "*"
